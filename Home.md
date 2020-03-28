@@ -1322,7 +1322,7 @@ OnReaderCardOut(BSTR msg)
 
 ###### 接口声明
 
-BSTR ReaderReadSSInfo(int zone)
+BSTR ReaderReadSSInfo(int readerId, int zone)
 
 ###### 功能
 
@@ -1406,7 +1406,7 @@ OnReaderReadSSInfo(BSTR msg)
 
 ###### 接口声明
 
-BSTR ReaderReadBKNum()
+BSTR ReaderReadBKNum(int readerId)
 
 ###### 功能
 
